@@ -1,0 +1,5 @@
+{
+    "command.category": "一键自动格式化",
+    "command.title": "格式化并保存所有打开的文档",
+    "configuration.showStatusBarItem.description": "在状态栏显示“全部格式化”按钮。"
+}

@@ -1,0 +1,79 @@
+{
+    "name": "one-click-auto-formatter",
+    "displayName": "One-Click Auto Formatter",
+    "description": "Format and automatically save all open documents using each document's default formatter.",
+    "publisher": "aries-shaw",
+    "author": {
+        "name": "Aries Shaw"
+    },
+    "version": "0.0.1",
+    "license": "MIT",
+    "icon": "images/icon.png",
+    "galleryBanner": {
+        "color": "#1F3A8A",
+        "theme": "dark"
+    },
+    "pricing": "Free",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/YingguLX/one-click-auto-formatter.git"
+    },
+    "bugs": {
+        "url": "https://github.com/YingguLX/one-click-auto-formatter/issues"
+    },
+    "homepage": "https://github.com/YingguLX/one-click-auto-formatter#readme",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "categories": [
+        "Formatters",
+        "Other"
+    ],
+    "keywords": [
+        "format",
+        "formatter",
+        "format all",
+        "save",
+        "batch",
+        "editor",
+        "productivity"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./out/extension.js",
+    "l10n": "./l10n",
+    "contributes": {
+        "commands": [
+            {
+                "command": "oneClickAutoFormatter.formatSaveAll",
+                "title": "%command.title%",
+                "category": "%command.category%"
+            }
+        ],
+        "configuration": {
+            "title": "One-Click Auto Formatter",
+            "properties": {
+                "oneClickAutoFormatter.showStatusBarItem": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "%configuration.showStatusBarItem.description%"
+                }
+            }
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "validate:l10n": "node ./scripts/validate-l10n.js",
+        "test": "node ./test/launch.js",
+        "package": "vsce package"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/vscode": "^1.80.0",
+        "@vscode/vsce": "^3.0.0",
+        "typescript": "^5.4.0"
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "command.category": "원클릭 자동 포매터",
+    "command.title": "열려 있는 모든 문서 서식 지정 및 저장",
+    "configuration.showStatusBarItem.description": "상태 표시줄에 '모두 서식 지정' 버튼을 표시합니다."
+}

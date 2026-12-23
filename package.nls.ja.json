@@ -1,0 +1,5 @@
+{
+    "command.category": "ワンクリック自動フォーマッター",
+    "command.title": "開いているすべてのドキュメントをフォーマットして保存",
+    "configuration.showStatusBarItem.description": "ステータスバーに [すべてフォーマット] ボタンを表示します。"
+}

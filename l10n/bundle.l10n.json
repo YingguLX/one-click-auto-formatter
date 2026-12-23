@@ -1,0 +1,22 @@
+{
+    "Untitled document": "Untitled document",
+    "Failed to open: {0}": "Failed to open: {0}",
+    "Pre-save failed": "Pre-save failed",
+    "Failed to activate target editor": "Failed to activate target editor",
+    "Formatting failed: {0}": "Formatting failed: {0}",
+    "Save after formatting failed": "Save after formatting failed",
+    "Document remained unsaved": "Document remained unsaved",
+    "[formatted] {0}": "[formatted] {0}",
+    "[unchanged] {0}": "[unchanged] {0}",
+    "[skipped] {0} - {1}": "[skipped] {0} - {1}",
+    "[failed] {0} - {1}": "[failed] {0} - {1}",
+    "[cancelled] {0} document(s) remaining": "[cancelled] {0} document(s) remaining",
+    "Summary: {0} changed, {1} unchanged, {2} skipped, {3} failed": "Summary: {0} changed, {1} unchanged, {2} skipped, {3} failed",
+    "Note: An unchanged result may mean the file was already formatted, no formatter was available, or the formatter picker was cancelled.": "Note: An unchanged result may mean the file was already formatted, no formatter was available, or the formatter picker was cancelled.",
+    "Formatting complete: {0} changed, {1} unchanged, {2} skipped, {3} failed": "Formatting complete: {0} changed, {1} unchanged, {2} skipped, {3} failed",
+    "Cancelled with {0} document(s) remaining.": "Cancelled with {0} document(s) remaining.",
+    "View Report": "View Report",
+    "Format All": "Format All",
+    "Formatting...": "Formatting...",
+    "Format and save all open documents using their default formatters": "Format and save all open documents using their default formatters"
+}

@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+out/
+
+# Packaged extension
+*.vsix
+
+# Local test profiles and fixtures
+_vscode-test/
+test/workspace/
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

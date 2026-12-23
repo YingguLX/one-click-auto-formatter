@@ -1,0 +1,5 @@
+{
+    "command.category": "One-Click Auto Formatter",
+    "command.title": "Format & Save All Open Documents",
+    "configuration.showStatusBarItem.description": "Show the Format All button in the status bar."
+}

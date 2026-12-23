@@ -1,0 +1,5 @@
+{
+    "command.category": "一鍵自動格式化",
+    "command.title": "格式化並儲存所有開啟的文件",
+    "configuration.showStatusBarItem.description": "在狀態列顯示「全部格式化」按鈕。"
+}

@@ -1,0 +1,22 @@
+{
+    "Untitled document": "タイトルなしのドキュメント",
+    "Failed to open: {0}": "開けませんでした: {0}",
+    "Pre-save failed": "事前保存に失敗しました",
+    "Failed to activate target editor": "対象のエディターをアクティブにできませんでした",
+    "Formatting failed: {0}": "フォーマットに失敗しました: {0}",
+    "Save after formatting failed": "フォーマット後の保存に失敗しました",
+    "Document remained unsaved": "ドキュメントが未保存のままです",
+    "[formatted] {0}": "[フォーマット済み] {0}",
+    "[unchanged] {0}": "[変更なし] {0}",
+    "[skipped] {0} - {1}": "[スキップ] {0} - {1}",
+    "[failed] {0} - {1}": "[失敗] {0} - {1}",
+    "[cancelled] {0} document(s) remaining": "[キャンセル] 残り {0} 件のドキュメントが未処理です",
+    "Summary: {0} changed, {1} unchanged, {2} skipped, {3} failed": "概要: 変更あり {0}、変更なし {1}、スキップ {2}、失敗 {3}",
+    "Note: An unchanged result may mean the file was already formatted, no formatter was available, or the formatter picker was cancelled.": "注: 変更なしの結果は、ファイルがすでにフォーマット済みであるか、利用可能なフォーマッターがないか、フォーマッターの選択がキャンセルされたことを意味する場合があります。",
+    "Formatting complete: {0} changed, {1} unchanged, {2} skipped, {3} failed": "フォーマット完了: 変更あり {0}、変更なし {1}、スキップ {2}、失敗 {3}",
+    "Cancelled with {0} document(s) remaining.": "キャンセルしました。残り {0} 件のドキュメントが未処理です。",
+    "View Report": "レポートを表示",
+    "Format All": "すべてフォーマット",
+    "Formatting...": "フォーマット中...",
+    "Format and save all open documents using their default formatters": "デフォルトフォーマッターで開いているすべてのドキュメントをフォーマットして保存します"
+}
